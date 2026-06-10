@@ -9,7 +9,7 @@ class SimpleBST:
         self.root = None
     
     def insert(self, value):
-        """Вставка элемента"""
+       
         self.root = self._insert_recursive(self.root, value)
         print(f"Вставлено: {value}")
     
@@ -25,7 +25,7 @@ class SimpleBST:
         return root
     
     def find_smallest(self):
-        """Вариант 4: Нахождение минимального элемента"""
+        
         if self.root is None:
             return None
         
@@ -36,7 +36,7 @@ class SimpleBST:
         return current.value
     
     def print_tree(self):
-        """Визуализация дерева"""
+        
         print("\nДЕРЕВО:")
         self._print_recursive(self.root, 0)
         print()
@@ -53,7 +53,7 @@ class SimpleBST:
         self._print_recursive(root.left, level + 1)
     
     def inorder(self):
-        """Симметричный обход (отсортированный)"""
+        
         print("\nОТСОРТИРОВАННЫЙ ОБХОД:")
         self._inorder_recursive(self.root)
         print()
